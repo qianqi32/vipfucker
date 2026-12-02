@@ -1,6 +1,6 @@
 # 已适配应用
 
-下表列出 v0.0.9 正式版的 304 个适配目标，推荐版本和功能说明来自模块内或云端目录。同名应用以包名区分。目标应用更新后，规则可能不再适用；列表不代表所有版本或功能都经过设备验证。后续版本的适配范围以对应 Release 和模块内的应用列表为准。
+下表列出 v0.0.9 当前云端目录中的 370 个目标包，其中 304 个在 APK 本地目录中，另外 66 个需要联网同步目录并获取规则。推荐版本和功能说明来自模块内或云端目录，同名应用以包名区分。目标应用更新后，规则可能不再适用；列表不代表所有版本或功能都经过设备验证。
 
 | 应用 | 推荐版本 | 模块界面标注的功能 |
 | --- | --- | --- |
@@ -308,5 +308,71 @@
 | 万象灵动岛 | 全版本 | 解锁永久会员 |
 | 虫虫钢琴 | 全版本 | 解锁永久会员 |
 | AI音频剪辑 | 全版本通杀 | 解锁会员无限制使用 |
+| 不背单词 (`cn.com.langeasy.LangEasyLexis`) | 5.5.6 | 解锁会员 · 解锁特权 |
+| WPS Office (`cn.wps.moffice`) | 26.11.2 | 解锁会员 · 免广告 |
+| Adobe PS Express (`com.adobe.psmobile`) | 17.7.12 | Premium 特性权益全解锁 |
+| Android Faker (`com.android1500.androidfaker`) | 1.9.2 | 解锁 Pro |
+| 自动连点器 (`com.autoclicker.clicker`) | 全版本 | 去广告 |
+| 百度输入法定制版 (`com.baidu.input_oppo`) | 8.5.302.478 | 剪贴板历史上限提升 |
+| 泡泡熊下载 (`com.bubblebear.download`) | 全版本 | 解锁VIP会员 |
+| 冰箱 IceBox (`com.catchingnow.icebox`) | 3.25.3 | 解锁高级功能 |
+| AI记牌器 (`com.dakeaghioebah.airegister`) | 全版本 | 解锁会员 · 永久有效 |
+| Symbolab 数学求解器 (`com.devsense.symbolab`) | 全版本 | 解锁专业版 |
+| 录音大师 (`com.duapps.recorder`) | 全版本 | 解锁会员 |
+| 百度网盘国际版 (`com.dubox.drive`) | 全版本 | 解锁VIP · 去广告 |
+| 堆糖 (`com.duitang.main`) | 8.42.3 | 解锁VIP会员 |
+| Ethan 基础组件应用 (`com.ethan.base`) | 全版本 | 解锁会员 |
+| 德语听写 (`com.eusoft.ting`) | 全版本 | 解锁会员 |
+| 丰享钱包出行组件 (`com.finshell.wallet`) | 全版本 | 去广告 · 解锁 |
+| 考古加 (`com.fz.kaogujia`) | 全版本 | 解锁会员 |
+| True NFC Tool (`com.geektoy.nfctool`) | 2.6.5 | 解锁 Pro |
+| 高分小说 (`com.gfxs.http`) | 全版本 | 解锁会员 |
+| 全球潮汐 (`com.globaltide`) | 全版本 | 解锁VIP |
+| 汽修宝典 (`com.gwkj.qixiubaodian`) | 2.9.8 | 解锁VIP会员 |
+| HelloTalk (`com.hellotalk`) | 6.1.51 | 解锁VIP会员 |
+| OPPO主题商店 (`com.heytap.themestore`) | 17.6.0 | 解锁VIP · 资源解锁 |
+| 悬浮时钟 (`com.hzjuzhi.floatingclock`) | 全版本 | 解锁专业版 |
+| 讯飞超绘 (`com.iflytek.ultraplot`) | 全版本 | 解锁会员 |
+| MiraiMind (`com.immomo.miraimind`) | 全版本 | 解锁会员 |
+| 驾校一点通 (`com.jdjdc.jdfastjdc`) | 全版本 | 解锁VIP会员 |
+| 熊大快跑 (`com.joym.xiongdakuaipao`) | 全版本 | 会员解锁 · 去广告 |
+| 快对AI (`com.kuaiduizuoye.scan`) | 6.61.0 | 高清特权解锁 |
+| 笔灵小说 (`com.linovelib.bilinovel`) | 全版本 | 去广告 · 解锁会员 |
+| Liuzho 文件管理器 (`com.liuzho.file.explorer`) | 全版本 | 解锁Pro |
+| Meetup (`com.meetup`) | 全版本 | 解锁Pro会员 |
+| 可乐记账 (`com.miaoa.cola`) | 全版本 | 解锁会员 |
+| MOJi辞書 (`com.mojitec.mojidict`) | 全版本 | 解锁会员 |
+| 摩托邦 (`com.motoband`) | 全版本 | 解锁会员 |
+| MovieHunter (`com.moviehunter.app`) | 全版本 | 去广告 |
+| MyScript Nebo (`com.myscript.nebo`) | 全版本 | 解锁付费功能 |
+| OPPO主题商店 (`com.nearme.themespace`) | 全版本 | 主题破解 · 免广告 · 会员 |
+| 网易云音乐 (`com.netease.cloudmusic`) | 全版本 | 加密音乐文件解密 |
+| BlurOne (`com.nexdev.blurone`) | 全版本 | 解锁付费 |
+| 诺动条码 (`com.numob.barcode`) | 4.1.6 | 解锁高级功能 |
+| OPPO游戏助手 (`com.oplus.games`) | 10.16.2 | 游戏助手功能全开 |
+| 哔咔（picacg 渠道） (`com.picacg`) | 全版本 | 去广告 |
+| 哔咔漫画 (`com.picacomic.fregata`) | 全版本 | 去广告 |
+| 夸克浏览器 (`com.quark.browser`) | 10.0.5.960 | 网盘会员判定全解锁 |
+| Speak (`com.selabs.speak`) | 4.38.0 | 解锁Premium会员 |
+| 鲨鱼记账 (`com.shark.jizhang`) | 5.22.1 | 解锁社区会员 · 去广告 |
+| 荣耀固件查找器 (`com.taylo.honorfirmfinder`) | 全版本 | 去广告 · 解锁 |
+| Todoist (`com.todoist`) | v11902 | Pro 解锁 |
+| 苹果盒子V2 (`com.toolboxvtwo.appleboxvtwo`) | 全版本 | 解锁会员 |
+| HowEar (`com.wakeup.howear`) | 全版本 | 解锁会员 |
+| 365日历 (`com.when.coco`) | 7.6.7 | 解锁VIP会员 |
+| XHey (`com.xhey.app`) | 全版本 | 解锁会员 |
+| Image&Video Date Fixer (`eu.duong.imagedatefixer`) | 3.6.0 | 解锁Premium会员 |
+| DevCheck (`flar2.devcheck`) | 6.30 | Pro 终身权益点亮 |
+| Thanox (`github.tornaco.android.thanos`) | 全版本 | 解锁订阅 |
+| AWSL (`me.alzz.awsl`) | 全版本 | 解锁Pro |
+| 薄荷记账 (`melandru.lonicera`) | 11.5.6 | 会员模型解锁 |
+| Easy German (`mobi.eup.easygerman`) | 全版本 | 解锁会员 |
+| HSJ Pro (`net.huanci.hsjpro`) | 全版本 | 解锁会员 |
+| ReadEra (`org.readera`) | 全版本 | 解锁专业版 · TTS |
+| Painless (`tech.xiangzi.painless`) | 全版本 | 解锁会员 |
+| ShortX (`tornaco.apps.shortx`) | 全版本 | 解锁订阅 |
+| 动画疯 (`tw.com.gamer.android.animad`) | 全版本 | 会员显示解锁 |
+| Let's Go Boost (`world.letsgo.booster.android.pro`) | 全版本 | 解锁会员 · 去广告 |
+| ZTKU (`ztku.cc`) | 全版本 | 解锁会员 |
 
 部分适配目标默认不会显示在模块列表中。应用出现在模块列表中不代表已在 LSPosed 授权作用域。安装或更新模块后，请为需要的应用授权作用域，并重启目标应用进程。
